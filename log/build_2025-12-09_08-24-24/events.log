@@ -1,0 +1,347 @@
+[0.000000] (-) TimerEvent: {}
+[0.000991] (robot_sim) JobQueued: {'identifier': 'robot_sim', 'dependencies': OrderedDict()}
+[0.001703] (robot_sim) JobStarted: {'identifier': 'robot_sim'}
+[0.015196] (robot_sim) JobProgress: {'identifier': 'robot_sim', 'progress': 'cmake'}
+[0.017293] (robot_sim) JobProgress: {'identifier': 'robot_sim', 'progress': 'build'}
+[0.017342] (robot_sim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/satrio/line_follower_ws/build/robot_sim', '--', '-j16', '-l16'], 'cwd': '/home/satrio/line_follower_ws/build/robot_sim', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'satrio'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/satrio'), ('OLDPWD', '/home/satrio/line_follower_ws'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/satrio/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'satrio'), ('NAME', 'LAPTOP-3FOB5AC1'), ('WSL_INTEROP', '/run/WSL/322_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/satrio/.local/bin:/home/satrio/ros2_ws/install/my_line_follower/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/PlasticSCM5/server:/mnt/c/Program Files/PlasticSCM5/client:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/usbipd-win/:/mnt/c/Users/Satrio/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/Satrio/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/Satrio/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/Satrio/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Satrio/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/xampp/php:/mnt/c/Users/Satrio/AppData/Roaming/npm:/mnt/c/Program Files/nodejs:/mnt/c/msys64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'a5a4477c-5af8-4819-81ac-35b27d55fd1a'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/satrio/line_follower_ws/build/robot_sim'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/satrio/ros2_ws/build/my_robot_controller:/home/satrio/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/satrio/ros2_ws/build/my_line_follower:/home/satrio/ros2_ws/install/my_line_follower/lib/python3.10/site-packages:/home/satrio/ros2_ws/build/cv_realtime_project:/home/satrio/ros2_ws/install/cv_realtime_project/lib/python3.10/site-packages:/home/satrio/ros2_ws/build/cv_project:/home/satrio/ros2_ws/install/cv_project/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:'), ('CMAKE_PREFIX_PATH', '/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble')]), 'shell': False}
+[0.100129] (-) TimerEvent: {}
+[0.173390] (robot_sim) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200439] (-) TimerEvent: {}
+[0.280283] (robot_sim) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.302417] (-) TimerEvent: {}
+[0.312250] (robot_sim) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[0.402575] (-) TimerEvent: {}
+[0.503033] (-) TimerEvent: {}
+[0.604570] (-) TimerEvent: {}
+[0.704844] (-) TimerEvent: {}
+[0.806542] (-) TimerEvent: {}
+[0.906896] (-) TimerEvent: {}
+[1.007200] (-) TimerEvent: {}
+[1.107518] (-) TimerEvent: {}
+[1.207807] (-) TimerEvent: {}
+[1.308071] (-) TimerEvent: {}
+[1.408341] (-) TimerEvent: {}
+[1.508651] (-) TimerEvent: {}
+[1.608945] (-) TimerEvent: {}
+[1.709201] (-) TimerEvent: {}
+[1.710104] (robot_sim) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[1.739015] (robot_sim) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.742162] (robot_sim) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.751998] (robot_sim) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.765654] (robot_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.780172] (robot_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.809399] (-) TimerEvent: {}
+[1.827516] (robot_sim) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.830963] (robot_sim) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.863715] (robot_sim) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.878843] (robot_sim) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.909579] (-) TimerEvent: {}
+[2.010090] (-) TimerEvent: {}
+[2.110915] (-) TimerEvent: {}
+[2.211633] (-) TimerEvent: {}
+[2.226010] (robot_sim) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[2.232010] (robot_sim) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[2.311808] (-) TimerEvent: {}
+[2.412101] (-) TimerEvent: {}
+[2.504577] (robot_sim) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.512495] (-) TimerEvent: {}
+[2.612795] (-) TimerEvent: {}
+[2.646791] (robot_sim) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[2.712930] (-) TimerEvent: {}
+[2.720590] (robot_sim) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[2.724397] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.736549] (robot_sim) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[2.740662] (robot_sim) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[2.747079] (robot_sim) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[2.748137] (robot_sim) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[2.754550] (robot_sim) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[2.754617] (robot_sim) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[2.754668] (robot_sim) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[2.754892] (robot_sim) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[2.755022] (robot_sim) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[2.755163] (robot_sim) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[2.755205] (robot_sim) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[2.755231] (robot_sim) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[2.755487] (robot_sim) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[2.755587] (robot_sim) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[2.755625] (robot_sim) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[2.755652] (robot_sim) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[2.813165] (-) TimerEvent: {}
+[2.913636] (-) TimerEvent: {}
+[3.014051] (-) TimerEvent: {}
+[3.114756] (-) TimerEvent: {}
+[3.215065] (-) TimerEvent: {}
+[3.315527] (-) TimerEvent: {}
+[3.415876] (-) TimerEvent: {}
+[3.516152] (-) TimerEvent: {}
+[3.616563] (-) TimerEvent: {}
+[3.717381] (-) TimerEvent: {}
+[3.817686] (-) TimerEvent: {}
+[3.918152] (-) TimerEvent: {}
+[4.018546] (-) TimerEvent: {}
+[4.118915] (-) TimerEvent: {}
+[4.219273] (-) TimerEvent: {}
+[4.319559] (-) TimerEvent: {}
+[4.419832] (-) TimerEvent: {}
+[4.520117] (-) TimerEvent: {}
+[4.620434] (-) TimerEvent: {}
+[4.720699] (-) TimerEvent: {}
+[4.820981] (-) TimerEvent: {}
+[4.921270] (-) TimerEvent: {}
+[5.021628] (-) TimerEvent: {}
+[5.121897] (-) TimerEvent: {}
+[5.222174] (-) TimerEvent: {}
+[5.322448] (-) TimerEvent: {}
+[5.422725] (-) TimerEvent: {}
+[5.523082] (-) TimerEvent: {}
+[5.623385] (-) TimerEvent: {}
+[5.723650] (-) TimerEvent: {}
+[5.823897] (-) TimerEvent: {}
+[5.924179] (-) TimerEvent: {}
+[6.024498] (-) TimerEvent: {}
+[6.124765] (-) TimerEvent: {}
+[6.225042] (-) TimerEvent: {}
+[6.325311] (-) TimerEvent: {}
+[6.425581] (-) TimerEvent: {}
+[6.525853] (-) TimerEvent: {}
+[6.626295] (-) TimerEvent: {}
+[6.726748] (-) TimerEvent: {}
+[6.827425] (-) TimerEvent: {}
+[6.927745] (-) TimerEvent: {}
+[7.028177] (-) TimerEvent: {}
+[7.128770] (-) TimerEvent: {}
+[7.229312] (-) TimerEvent: {}
+[7.329695] (-) TimerEvent: {}
+[7.430218] (-) TimerEvent: {}
+[7.530772] (-) TimerEvent: {}
+[7.631352] (-) TimerEvent: {}
+[7.731884] (-) TimerEvent: {}
+[7.832285] (-) TimerEvent: {}
+[7.932608] (-) TimerEvent: {}
+[8.033149] (-) TimerEvent: {}
+[8.133525] (-) TimerEvent: {}
+[8.233816] (-) TimerEvent: {}
+[8.334271] (-) TimerEvent: {}
+[8.434654] (-) TimerEvent: {}
+[8.534992] (-) TimerEvent: {}
+[8.635298] (-) TimerEvent: {}
+[8.735595] (-) TimerEvent: {}
+[8.835902] (-) TimerEvent: {}
+[8.936250] (-) TimerEvent: {}
+[9.036540] (-) TimerEvent: {}
+[9.137229] (-) TimerEvent: {}
+[9.237514] (-) TimerEvent: {}
+[9.337800] (-) TimerEvent: {}
+[9.438738] (-) TimerEvent: {}
+[9.539069] (-) TimerEvent: {}
+[9.639419] (-) TimerEvent: {}
+[9.739979] (-) TimerEvent: {}
+[9.840345] (-) TimerEvent: {}
+[9.940725] (-) TimerEvent: {}
+[10.041204] (-) TimerEvent: {}
+[10.141807] (-) TimerEvent: {}
+[10.242105] (-) TimerEvent: {}
+[10.342384] (-) TimerEvent: {}
+[10.442677] (-) TimerEvent: {}
+[10.542961] (-) TimerEvent: {}
+[10.643227] (-) TimerEvent: {}
+[10.743529] (-) TimerEvent: {}
+[10.843831] (-) TimerEvent: {}
+[10.944127] (-) TimerEvent: {}
+[11.044488] (-) TimerEvent: {}
+[11.145089] (-) TimerEvent: {}
+[11.245389] (-) TimerEvent: {}
+[11.345692] (-) TimerEvent: {}
+[11.445984] (-) TimerEvent: {}
+[11.546250] (-) TimerEvent: {}
+[11.647378] (-) TimerEvent: {}
+[11.747834] (-) TimerEvent: {}
+[11.848286] (-) TimerEvent: {}
+[11.948684] (-) TimerEvent: {}
+[12.048993] (-) TimerEvent: {}
+[12.149279] (-) TimerEvent: {}
+[12.249602] (-) TimerEvent: {}
+[12.349884] (-) TimerEvent: {}
+[12.450212] (-) TimerEvent: {}
+[12.550553] (-) TimerEvent: {}
+[12.650900] (-) TimerEvent: {}
+[12.751302] (-) TimerEvent: {}
+[12.851662] (-) TimerEvent: {}
+[12.952122] (-) TimerEvent: {}
+[13.052464] (-) TimerEvent: {}
+[13.152769] (-) TimerEvent: {}
+[13.253061] (-) TimerEvent: {}
+[13.353369] (-) TimerEvent: {}
+[13.453694] (-) TimerEvent: {}
+[13.554005] (-) TimerEvent: {}
+[13.654381] (-) TimerEvent: {}
+[13.754783] (-) TimerEvent: {}
+[13.855237] (-) TimerEvent: {}
+[13.956321] (-) TimerEvent: {}
+[14.056797] (-) TimerEvent: {}
+[14.157406] (-) TimerEvent: {}
+[14.257760] (-) TimerEvent: {}
+[14.358170] (-) TimerEvent: {}
+[14.458564] (-) TimerEvent: {}
+[14.558857] (-) TimerEvent: {}
+[14.659160] (-) TimerEvent: {}
+[14.759462] (-) TimerEvent: {}
+[14.859787] (-) TimerEvent: {}
+[14.960105] (-) TimerEvent: {}
+[15.060472] (-) TimerEvent: {}
+[15.160774] (-) TimerEvent: {}
+[15.261116] (-) TimerEvent: {}
+[15.361381] (-) TimerEvent: {}
+[15.461651] (-) TimerEvent: {}
+[15.561927] (-) TimerEvent: {}
+[15.662207] (-) TimerEvent: {}
+[15.762468] (-) TimerEvent: {}
+[15.862746] (-) TimerEvent: {}
+[15.963036] (-) TimerEvent: {}
+[16.063450] (-) TimerEvent: {}
+[16.163939] (-) TimerEvent: {}
+[16.264258] (-) TimerEvent: {}
+[16.364535] (-) TimerEvent: {}
+[16.464809] (-) TimerEvent: {}
+[16.565317] (-) TimerEvent: {}
+[16.665604] (-) TimerEvent: {}
+[16.765912] (-) TimerEvent: {}
+[16.866263] (-) TimerEvent: {}
+[16.966579] (-) TimerEvent: {}
+[17.066924] (-) TimerEvent: {}
+[17.167316] (-) TimerEvent: {}
+[17.267576] (-) TimerEvent: {}
+[17.367854] (-) TimerEvent: {}
+[17.468167] (-) TimerEvent: {}
+[17.568465] (-) TimerEvent: {}
+[17.668841] (-) TimerEvent: {}
+[17.769158] (-) TimerEvent: {}
+[17.869509] (-) TimerEvent: {}
+[17.970398] (-) TimerEvent: {}
+[18.070713] (-) TimerEvent: {}
+[18.171032] (-) TimerEvent: {}
+[18.271493] (-) TimerEvent: {}
+[18.371830] (-) TimerEvent: {}
+[18.472151] (-) TimerEvent: {}
+[18.572486] (-) TimerEvent: {}
+[18.673101] (-) TimerEvent: {}
+[18.773719] (-) TimerEvent: {}
+[18.874247] (-) TimerEvent: {}
+[18.974860] (-) TimerEvent: {}
+[19.075505] (-) TimerEvent: {}
+[19.175938] (-) TimerEvent: {}
+[19.276278] (-) TimerEvent: {}
+[19.376715] (-) TimerEvent: {}
+[19.477246] (-) TimerEvent: {}
+[19.577613] (-) TimerEvent: {}
+[19.677944] (-) TimerEvent: {}
+[19.778259] (-) TimerEvent: {}
+[19.878630] (-) TimerEvent: {}
+[19.978897] (-) TimerEvent: {}
+[20.079206] (-) TimerEvent: {}
+[20.179611] (-) TimerEvent: {}
+[20.279879] (-) TimerEvent: {}
+[20.369711] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[20.370688] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[20.370997] (robot_sim) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[20.379962] (-) TimerEvent: {}
+[20.480208] (-) TimerEvent: {}
+[20.580526] (-) TimerEvent: {}
+[20.680899] (-) TimerEvent: {}
+[20.781197] (-) TimerEvent: {}
+[20.881478] (-) TimerEvent: {}
+[20.981881] (-) TimerEvent: {}
+[21.082202] (-) TimerEvent: {}
+[21.105229] (robot_sim) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[21.182315] (-) TimerEvent: {}
+[21.282598] (-) TimerEvent: {}
+[21.382913] (-) TimerEvent: {}
+[21.483343] (-) TimerEvent: {}
+[21.583694] (-) TimerEvent: {}
+[21.684003] (-) TimerEvent: {}
+[21.784253] (-) TimerEvent: {}
+[21.884510] (-) TimerEvent: {}
+[21.984777] (-) TimerEvent: {}
+[22.028136] (robot_sim) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[22.031594] (robot_sim) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[22.059435] (robot_sim) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[22.084980] (-) TimerEvent: {}
+[22.085280] (robot_sim) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[22.093652] (robot_sim) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[22.112520] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[22.112726] (robot_sim) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[22.185082] (-) TimerEvent: {}
+[22.285339] (-) TimerEvent: {}
+[22.385604] (-) TimerEvent: {}
+[22.485854] (-) TimerEvent: {}
+[22.586106] (-) TimerEvent: {}
+[22.686398] (-) TimerEvent: {}
+[22.786725] (-) TimerEvent: {}
+[22.803889] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[22.827202] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[22.827962] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[22.828326] (robot_sim) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[22.828612] (robot_sim) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[22.828683] (robot_sim) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[22.886841] (-) TimerEvent: {}
+[22.905487] (robot_sim) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[22.906100] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[22.906413] (robot_sim) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[22.906636] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[22.907874] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[22.908131] (robot_sim) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[22.986947] (-) TimerEvent: {}
+[23.087323] (-) TimerEvent: {}
+[23.187637] (-) TimerEvent: {}
+[23.287926] (-) TimerEvent: {}
+[23.388185] (-) TimerEvent: {}
+[23.488475] (-) TimerEvent: {}
+[23.588729] (-) TimerEvent: {}
+[23.688997] (-) TimerEvent: {}
+[23.789255] (-) TimerEvent: {}
+[23.831810] (robot_sim) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[23.838796] (robot_sim) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[23.860092] (robot_sim) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[23.867049] (robot_sim) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[23.885818] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[23.886008] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[23.886281] (robot_sim) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[23.889325] (-) TimerEvent: {}
+[23.889471] (robot_sim) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[23.891251] (robot_sim) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[23.956835] (robot_sim) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[23.957227] (robot_sim) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[23.957753] (robot_sim) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[23.958883] (robot_sim) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[23.961254] (robot_sim) StdoutLine: {'line': b'-- Configuring done\n'}
+[23.974101] (robot_sim) StdoutLine: {'line': b'-- Generating done\n'}
+[23.976058] (robot_sim) StdoutLine: {'line': b'-- Build files have been written to: /home/satrio/line_follower_ws/build/robot_sim\n'}
+[23.989945] (-) TimerEvent: {}
+[24.032844] (robot_sim) CommandEnded: {'returncode': 0}
+[24.038069] (robot_sim) JobProgress: {'identifier': 'robot_sim', 'progress': 'install'}
+[24.039362] (robot_sim) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/satrio/line_follower_ws/build/robot_sim'], 'cwd': '/home/satrio/line_follower_ws/build/robot_sim', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'satrio'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/satrio'), ('OLDPWD', '/home/satrio/line_follower_ws'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/satrio/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'satrio'), ('NAME', 'LAPTOP-3FOB5AC1'), ('WSL_INTEROP', '/run/WSL/322_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/satrio/.local/bin:/home/satrio/ros2_ws/install/my_line_follower/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/PlasticSCM5/server:/mnt/c/Program Files/PlasticSCM5/client:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Git LFS:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/usbipd-win/:/mnt/c/Users/Satrio/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/Satrio/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/Satrio/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/Satrio/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/Satrio/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/xampp/php:/mnt/c/Users/Satrio/AppData/Roaming/npm:/mnt/c/Program Files/nodejs:/mnt/c/msys64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'a5a4477c-5af8-4819-81ac-35b27d55fd1a'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/satrio/line_follower_ws/build/robot_sim'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/satrio/ros2_ws/build/my_robot_controller:/home/satrio/ros2_ws/install/my_robot_controller/lib/python3.10/site-packages:/home/satrio/ros2_ws/build/my_line_follower:/home/satrio/ros2_ws/install/my_line_follower/lib/python3.10/site-packages:/home/satrio/ros2_ws/build/cv_realtime_project:/home/satrio/ros2_ws/install/cv_realtime_project/lib/python3.10/site-packages:/home/satrio/ros2_ws/build/cv_project:/home/satrio/ros2_ws/install/cv_project/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:'), ('CMAKE_PREFIX_PATH', '/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble')]), 'shell': False}
+[24.042872] (robot_sim) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.043160] (robot_sim) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[24.043567] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/launch/sim.launch.py\n'}
+[24.043675] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/urdf/robot.urdf.xacro\n'}
+[24.043765] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/worlds/line_follower.world\n'}
+[24.043835] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/worlds/mboh.world\n'}
+[24.044058] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/lib/robot_sim/line_follower.py\n'}
+[24.044117] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim\n'}
+[24.044198] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim\n'}
+[24.044293] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh\n'}
+[24.044396] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv\n'}
+[24.044483] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/path.sh\n'}
+[24.044567] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/path.dsv\n'}
+[24.044778] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.bash\n'}
+[24.044837] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.sh\n'}
+[24.044919] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.zsh\n'}
+[24.044957] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.dsv\n'}
+[24.045023] (robot_sim) StdoutLine: {'line': b'-- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/package.dsv\n'}
+[24.050152] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/ament_index/resource_index/packages/robot_sim\n'}
+[24.050314] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake\n'}
+[24.050361] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake\n'}
+[24.050390] (robot_sim) StdoutLine: {'line': b'-- Up-to-date symlink: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/package.xml\n'}
+[24.052160] (robot_sim) CommandEnded: {'returncode': 0}
+[24.072884] (robot_sim) JobEnded: {'identifier': 'robot_sim', 'rc': 0}
+[24.073609] (-) EventReactorShutdown: {}

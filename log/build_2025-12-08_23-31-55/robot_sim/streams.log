@@ -1,0 +1,101 @@
+[0.017s] Invoking command in '/home/satrio/line_follower_ws/build/robot_sim': CMAKE_PREFIX_PATH=/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble /usr/bin/cmake /home/satrio/line_follower_ws/src/robot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/satrio/line_follower_ws/install/robot_sim
+[0.072s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.173s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.192s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[10.575s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[10.605s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[10.607s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[10.615s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[10.627s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[10.637s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[10.680s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[10.683s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[10.708s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[10.717s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[10.836s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[10.841s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[10.981s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[11.067s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[11.138s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[11.141s] -- Looking for ignition-math6 -- found version 6.15.1
+[11.148s] -- Searching for dependencies of ignition-math6
+[11.150s] -- Looking for OGRE...
+[11.154s] -- Found Ogre Ghadamon (1.9.0)
+[11.154s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[11.161s] -- Looking for OGRE_Paging...
+[11.161s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[11.161s] -- Looking for OGRE_Terrain...
+[11.161s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[11.162s] -- Looking for OGRE_Property...
+[11.162s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[11.162s] -- Looking for OGRE_RTShaderSystem...
+[11.162s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[11.162s] -- Looking for OGRE_Volume...
+[11.162s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[11.162s] -- Looking for OGRE_Overlay...
+[11.162s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[55.714s] -- Looking for ignition-math6 -- found version 6.15.1
+[55.724s] -- Looking for ignition-transport8 -- found version 8.2.1
+[55.725s] -- Searching for dependencies of ignition-transport8
+[57.708s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[59.640s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[59.643s] -- Checking for module 'libzmq >= 4'
+[59.654s] --   Found libzmq , version 4.3.4
+[59.681s] -- Checking for module 'uuid'
+[59.691s] --   Found uuid, version 2.37.2
+[59.710s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[59.710s] -- Searching for dependencies of ignition-msgs5
+[61.650s] -- Looking for ignition-math6 -- found version 6.15.1
+[61.658s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[61.659s] -- Looking for ignition-common3 -- found version 3.14.0
+[61.659s] -- Searching for dependencies of ignition-common3
+[61.659s] -- Looking for dlfcn.h - found
+[61.659s] -- Looking for libdl - found
+[61.771s] -- Searching for <ignition-common3> component [graphics]
+[61.775s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[61.775s] -- Searching for dependencies of ignition-common3-graphics
+[61.775s] -- Looking for ignition-math6 -- found version 6.15.1
+[61.778s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[61.779s] -- Searching for dependencies of ignition-fuel_tools4
+[64.952s] -- Checking for module 'jsoncpp'
+[64.961s] --   Found jsoncpp, version 1.9.5
+[64.984s] -- Checking for module 'libzip'
+[64.992s] --   Found libzip, version 1.7.3
+[65.011s] -- Looking for ignition-common3 -- found version 3.14.0
+[65.011s] -- Looking for ignition-math6 -- found version 6.15.1
+[65.012s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[65.017s] -- Gazebo version: 11.10
+[65.021s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[65.087s] -- Added test 'flake8' to check Python code syntax and style conventions
+[65.087s] -- Added test 'lint_cmake' to check CMake code style
+[65.088s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[65.089s] -- Added test 'xmllint' to check XML markup files
+[65.091s] -- Configuring done
+[65.098s] -- Generating done
+[65.099s] -- Build files have been written to: /home/satrio/line_follower_ws/build/robot_sim
+[65.113s] Invoked command in '/home/satrio/line_follower_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble /usr/bin/cmake /home/satrio/line_follower_ws/src/robot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/satrio/line_follower_ws/install/robot_sim
+[65.114s] Invoking command in '/home/satrio/line_follower_ws/build/robot_sim': CMAKE_PREFIX_PATH=/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble /usr/bin/cmake --build /home/satrio/line_follower_ws/build/robot_sim -- -j16 -l16
+[65.142s] Invoked command in '/home/satrio/line_follower_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble /usr/bin/cmake --build /home/satrio/line_follower_ws/build/robot_sim -- -j16 -l16
+[65.149s] Invoking command in '/home/satrio/line_follower_ws/build/robot_sim': CMAKE_PREFIX_PATH=/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble /usr/bin/cmake --install /home/satrio/line_follower_ws/build/robot_sim
+[65.153s] -- Install configuration: ""
+[65.154s] -- Execute custom install script
+[65.154s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/launch/sim.launch.py
+[65.159s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/urdf/robot.urdf.xacro
+[65.165s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/worlds/line_follower.world
+[65.170s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/lib/robot_sim/line_follower.py
+[65.176s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim
+[65.181s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim
+[65.186s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh
+[65.192s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv
+[65.197s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/path.sh
+[65.202s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/environment/path.dsv
+[65.207s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.bash
+[65.212s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.sh
+[65.217s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.zsh
+[65.222s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/local_setup.dsv
+[65.227s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/package.dsv
+[65.233s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/ament_index/resource_index/packages/robot_sim
+[65.239s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake
+[65.244s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake
+[65.250s] -- Symlinking: /home/satrio/line_follower_ws/install/robot_sim/share/robot_sim/package.xml
+[65.256s] Invoked command in '/home/satrio/line_follower_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/satrio/ros2_ws/install/my_robot_controller:/home/satrio/ros2_ws/install/cv_realtime_project:/home/satrio/ros2_ws/install/cv_project:/opt/ros/humble /usr/bin/cmake --install /home/satrio/line_follower_ws/build/robot_sim
